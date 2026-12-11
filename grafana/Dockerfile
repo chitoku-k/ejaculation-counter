@@ -1,2 +1,2 @@
-FROM grafana/grafana:13.3.2
+FROM grafana/grafana:13.4.0
 COPY . /etc/grafana/provisioning/
