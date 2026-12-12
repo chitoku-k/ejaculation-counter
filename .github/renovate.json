@@ -75,6 +75,10 @@
       "rangeStrategy": "auto"
     },
     {
+      "matchDepNames": ["rabbitmq"],
+      "separateMinorPatch": true
+    },
+    {
       "matchDepNames": ["rabbitmq-message-deduplication", "rabbitmq-message-deduplication-filename"],
       "groupName": "rabbitmq-message-deduplication"
     },
