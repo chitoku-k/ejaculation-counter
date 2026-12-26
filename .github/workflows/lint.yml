@@ -45,6 +45,6 @@ jobs:
           go-version-file: ${{ matrix.target }}/go.mod
           cache-dependency-path: ${{ matrix.target }}/go.sum
       - name: Lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           working-directory: ${{ matrix.target }}
